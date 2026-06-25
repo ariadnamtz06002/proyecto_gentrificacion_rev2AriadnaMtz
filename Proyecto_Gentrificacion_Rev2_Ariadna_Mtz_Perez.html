@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gentrificación en México</title>
+
+<link rel="stylesheet" href="estilos.css">
+
+<style>
+    body {
+        font-family: Poppins, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: powderblue;
+    }
+
+    nav {
+        background: #333;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    nav a:hover {
+        color: #00eaff;
+    }
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <a href="#" onclick="mostrar('integrantes')">Integrantes</a>
+    <a href="#" onclick="mostrar('quees')">Qué es</a>
+    <a href="#" onclick="mostrar('video')">Video</a>
+    <a href="#" onclick="mostrar('diagrama')">Diagrama</a>
+</nav>
+
+<!-- SECCIÓN: QUÉ ES -->
+<div id="quees" class="seccion">
+    <h2>¿Qué es la gentrificación?</h2>
+
+    <p>La gentrificación es un proceso urbano...</p>
+
+    <section id="imagenes">
+        <h2>Galería IA</h2>
+
+        <div class="galeria">
+            <img src="imagen 1.jpeg" alt="Descripción" style="border: 5px solid #FFFFFF; border-radius: 5px;">
+            <img src="imagen 2.jpeg" alt="Descripción" style="border: 5px solid #FF0000; border-radius: 5px;">
+            <img src="imagen 3.jpeg" alt="Descripción" style="border: 5px solid #FF00FF; border-radius: 5px;">
+            <img src="imagen 4.jpeg" alt="Descripción" style="border: 3px solid #00FF00; border-radius: 5px;">
+            <img src="imagen 5.jpeg" alt="Descripción" style="border: 3px solid #222; border-radius: 5px;">
+        </div>
+    </section>
+
+    <h2>Información sobre la Gentrificación</h2>
+
+    <table border="1" style="border-collapse: collapse; width: 100%;">
+        <tr>
+            <th>Aspecto</th>
+            <th>Descripción</th>
+        </tr>
+        <tr>
+            <td>¿Qué es?</td>
+            <td>Proceso de transformación...</td>
+        </tr>
+        <tr>
+            <td>Causas</td>
+            <td>Inversión inmobiliaria...</td>
+        </tr>
+        <tr>
+            <td>Ventajas</td>
+            <td>Mejora de infraestructura...</td>
+        </tr>
+        <tr>
+            <td>Desventajas</td>
+            <td>Aumento de rentas...</td>
+        </tr>
+        <tr>
+            <td>Ejemplos</td>
+            <td>Colonias urbanas...</td>
+        </tr>
+    </table>
+
+    <ul>
+        <li>Mejora la infraestructura...</li>
+        <li>Incrementa el valor...</li>
+        <li>Puede elevar el costo...</li>
+        <li>Provoca desplazamiento...</li>
+    </ul>
+
+    <a href="https://es.wikipedia.org/wiki/Gentrificaci%C3%B3n">Más información</a>
+</div>
+
+<!-- SECCIÓN: INTEGRANTES -->
+<div id="integrantes" class="seccion" style="display:none;">
+    <h2>Integrantes</h2>
+
+    <p class="integrante1">Ariadna Martinez Perez – Líder del proyecto</p>
+
+    <div class="contenedor">
+        <div class="card ariadna">
+            <h3>Ariadna Martínez</h3>
+            <img src="imagen_ari.jpeg" alt="Descripción de la imagen">
+
+            <div style="border: 3px solid #800080; padding: 15px; margin: 20px 0; border-radius: 8px; background-color: #f9f9f9; max-width: 500px;">
+                <p><strong>Participación:</strong> Encargada de la investigación...</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SECCIÓN: VIDEO -->
+<div id="video" class="seccion" style="display:none;">
+    <h2>Video</h2>
+
+    <video width="600" controls>
+        <source src="video_gentrificacion.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+    </video>
+</div>
+
+<!-- SECCIÓN: DIAGRAMA -->
+<div id="diagrama" class="seccion" style="display:none;">
+
+    <style>
+        /* Estilos del diagrama integrados */
+        #diagrama {
+            text-align: center;
+            background-color: #f0f8ff;
+            padding: 20px;
+        }
+
+        #diagrama h1 {
+            color: #2c3e50;
+        }
+
+        #diagrama .caja {
+            width: 250px;
+            margin: 10px auto;
+            padding: 15px;
+            border: 2px solid #3498db;
+            border-radius: 10px;
+            background-color: white;
+            text-align: left;
+        }
+
+        #diagrama .flecha {
+            font-size: 30px;
+            color: #e74c3c;
+            margin: 10px 0;
+        }
+    </style>
+
+    <h1>Diagrama de la Gentrificación</h1>
+
+    <div class="caja">
+        Proceso de transformación urbana donde población de mayor nivel económico desplaza a residentes originales de un barrio.
+        Origen del término: Ruth Glass, 1964, Londres.
+    </div>
+
+    <div class="flecha">⬇</div>
+
+    <div class="caja">
+        Inversión inmobiliaria: Compran barato, remodelan, venden/rentan caro.  
+        Políticas públicas: Mejoras de infraestructura que aumentan plusvalía.  
+        Turismo y plataformas: Airbnb desplaza vivienda de largo plazo.  
+        Cultura/Moda: Artistas y jóvenes llegan primero por rentas bajas, “ponen de moda” la zona.
+    </div>
+
+    <div class="flecha">⬇</div>
+
+    <div class="caja">
+        Consecuencias  
+        Negativas:  
+        - Desplazamiento de habitantes originales  
+        - Aumento de rentas y costo de vida  
+        - Pérdida de comercios tradicionales y cultura local  
+        - Conflictos vecinales  
+        Positivas:  
+        - Reducción de crimen en algunos casos  
+        - Mejor infraestructura y servicios  
+        - Rehabilitación de edificios abandonados
+    </div>
+
+    <div class="flecha">⬇</div>
+
+    <div class="caja">
+        Señales de gentrificación en un barrio  
+        - Llegan cafés de especialidad, galerías, coworkings  
+        - Cierran tienditas, tortillerías, mercados  
+        - Sube el precio del metro cuadrado >30% en pocos años  
+        - Cambian murales por arte “instagrammeable”  
+        - Aparecen letreros de “Se renta para Airbnb”
+    </div>
+
+    <div class="flecha">⬇</div>
+
+    <div class="caja">
+        Actores involucrados  
+        - Gentrificadores: Clase media-alta, nómadas digitales, inversionistas, turistas.  
+        - Gentrificados: Residentes originales, adultos mayores, inquilinos sin contrato.  
+        - Facilitadores: Gobierno con permisos, inmobiliarias, apps como Airbnb.  
+        - Pioneros: Artistas/estudiantes que llegan primero por renta barata y detonan el cambio.
+    </div>
+
+    <div class="flecha">⬇</div>
+
+    <div class="caja">
+        Ejemplos en México  
+        - CDMX: Roma, Condesa, Juárez, Santa María la Ribera. Rentas subieron 80%+ en 10 años.  
+        - Oaxaca: Centro histórico desplazado por hoteles boutique y mezcalerías para turistas.  
+        - Toluca: Barrios como Santa Ana Tlapaltitlán con llegada de plazas y condos nuevos.
+    </div>
+
+</div>
+
+<script>
+function mostrar(id) {
+    let secciones = document.querySelectorAll('.seccion');
+    secciones.forEach(sec => sec.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
